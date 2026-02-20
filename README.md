@@ -1,11 +1,11 @@
-# Mail Classification
+# Text Classification
 
 This project uses Data Version Control (DVC) to manage data, models, and the machine learning pipeline.
 
 ## Data Version Control (DVC) Documentation
 
 ### 1. Overview
-DVC is a tool for data science that takes advantage of existing software engineering toolset. It helps machine learning teams manage large datasets, make projects reproducible, and collaborate effectively. Think of it as "Git for data".
+DVC is a tool for data science that takes advantage of the existing software engineering toolset. It helps machine learning teams manage large datasets, make projects reproducible, and collaborate effectively. Think of it as "Git for data".
 
 ### 2. Setup
 To set up the project environment with DVC:
